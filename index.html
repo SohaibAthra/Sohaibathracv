@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صهيب أبو عاذره | Portfolio</title>
+    <style>
+        :root { --main-bg: #0d1117; --card-bg: #161b22; --text-color: #c9d1d9; --accent: #58a6ff; --border: #30363d; }
+        body { background-color: var(--main-bg); color: var(--text-color); font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 40px 20px; line-height: 1.8; }
+        .container { max-width: 850px; margin: auto; background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 40px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        h1 { color: var(--accent); font-size: 2.5rem; margin-bottom: 5px; }
+        .subtitle { font-size: 1.2rem; color: #8b949e; margin-bottom: 30px; border-bottom: 1px solid var(--border); padding-bottom: 20px; }
+        h2 { color: #f0f6fc; border-right: 4px solid var(--accent); padding-right: 15px; margin-top: 40px; }
+        .badge { background: #238636; color: #fff; padding: 2px 12px; border-radius: 20px; font-size: 0.9rem; }
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 20px; }
+        .skill-card { background: #21262d; border: 1px solid var(--border); padding: 15px; border-radius: 8px; text-align: center; }
+        ul { list-style: none; padding: 0; }
+        li { margin-bottom: 15px; padding-right: 20px; position: relative; }
+        li::before { content: "▹"; position: absolute; right: 0; color: var(--accent); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>صهيب ياسر أبو عاذره</h1>
+        <div class="subtitle">مُدرس لغة إنجليزية | خبير تقني | مطور Unreal Engine</div>
+
+        <h2>🎓 التعليم والشهادات</h2>
+        <ul>
+            <li><strong>بكالوريوس لغة إنجليزية:</strong> جامعة جرش الأهلية (سنة التخرج 2015).</li>
+            <li><strong>شهادة IELTS:</strong> حاصل على درجة <span class="badge">7.5 / 9</span>.</li>
+        </ul>
+
+        <h2>💼 الخبرة العملية</h2>
+        <ul>
+            <li><strong>التدريس (10 سنوات):</strong> خبرة واسعة في تدريس الطلاب بأساليب حديثة (عام وخصوصي).</li>
+            <li><strong>Unreal Engine:</strong> خبرة سنتين في العمل على المحرك وتطوير البيئات.</li>
+            <li><strong>Microsoft Expert:</strong> احترافية عالية في التعامل مع أنظمة مايكروسوفت.</li>
+        </ul>
+
+        <h2>🛠 المهارات التقنية</h2>
+        <div class="skills-grid">
+            <div class="skill-card">أجهزة الكمبيوتر وصيانتها</div>
+            <div class="skill-card">أنظمة الهواتف والتابلت</div>
+            <div class="skill-card">تطوير Unreal Engine</div>
+            <div class="skill-card">اللغة الإنجليزية الأكاديمية</div>
+        </div>
+    </div>
+</body>
+</html>
